@@ -7,9 +7,13 @@ from cpn.mcp_server.server import mcp
 pytestmark = pytest.mark.asyncio
 
 
-async def test_tool_is_registered():
+async def test_tools_are_registered():
     names = {t.name for t in await mcp.list_tools()}
-    assert "cpn_get_occupation_lmi" in names
+    assert {
+        "cpn_get_occupation_lmi",
+        "cpn_translate_military_role",
+        "cpn_rank_occupations",
+    } <= names
 
 
 async def test_tool_input_requires_query():
