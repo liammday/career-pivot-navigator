@@ -1,0 +1,17 @@
+soc_code,esco_uri,esco_title,isco_group
+2134,http://data.europa.eu/esco/occupation/f2b15a0e-e65a-438a-affb-29b9d50b77d1,software developer,2512
+2137,http://data.europa.eu/esco/occupation/cf2b03cd-feb7-4f47-90f6-ff1ed6016d3d,ICT network engineer,2523
+2131,http://data.europa.eu/esco/occupation/8b6388a4-4904-471b-9331-d3b1211f5525,ICT project manager,1330
+2231,http://data.europa.eu/esco/occupation/95cda6a9-a70a-4a93-9442-11d573cb4a02,midwife,2222
+2233,http://data.europa.eu/esco/occupation/18e14e61-495b-44cc-a7c6-df4c625934ba,specialist nurse,2221
+3113,http://data.europa.eu/esco/occupation/b31e404e-9af6-457d-a58a-208f612eeba3,mechanical engineering technician,3115
+5213,http://data.europa.eu/esco/occupation/7aedaa07-3884-4c5b-88f9-80997b2aa54b,welder,7212
+5223,http://data.europa.eu/esco/occupation/269c47e7-9017-4aa6-bce8-49e89a696a64,industrial machinery mechanic,7233
+5231,http://data.europa.eu/esco/occupation/4ad4024e-d1d3-4dea-b6d1-2c7948111dce,vehicle technician,7231
+5234,http://data.europa.eu/esco/occupation/91373a70-79b6-47a2-aa50-07dfe20dd258,aircraft maintenance technician,7232
+5241,http://data.europa.eu/esco/occupation/5dbb9cf0-b226-402c-a295-2f42ef05ff8b,domestic electrician,7411
+5242,http://data.europa.eu/esco/occupation/056bef79-c125-47ab-b6b9-8eed05c9458c,telecommunications technician,7422
+5315,http://data.europa.eu/esco/occupation/ed3cf43d-c2c1-4c46-82fc-1375e27e0290,plumber,7126
+5316,http://data.europa.eu/esco/occupation/2a22ff9e-de3b-408d-b312-5034896cc4f4,carpenter,7115
+8211,http://data.europa.eu/esco/occupation/45037d43-a8f5-4f46-b332-b2935bc305f4,cargo vehicle driver,8332
+9231,http://data.europa.eu/esco/occupation/31808988-fc0a-4bc3-9e47-27216d6759f5,security guard,5414

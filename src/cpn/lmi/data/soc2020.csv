@@ -1,0 +1,553 @@
+soc_code,title,level,type,nomis_value,parent_nomis_value
+,Total,0,Occupation,0,
+1,"Managers, Directors And Senior Official",1,1-digit occupation,1000001,0
+11,Corporate Managers And Directors,2,2-digit occupation,100000,1000001
+111,Chief Executives and Senior Officials,3,3-digit occupation,10000,100000
+1111,Chief executives and senior officials,4,4-digit occupation,1,10000
+1112,Elected officers and representatives,4,4-digit occupation,2,10000
+112,Production Managers and Directors,3,3-digit occupation,10001,100000
+1121,Production managers and directors in manufacturing,4,4-digit occupation,3,10001
+1122,Production managers and directors in construction,4,4-digit occupation,4,10001
+1123,Production managers and directors in mining and energy,4,4-digit occupation,5,10001
+113,Functional Managers and Directors,3,3-digit occupation,10002,100000
+1131,Financial managers and directors,4,4-digit occupation,6,10002
+1132,"Marketing, sales and advertising directors",4,4-digit occupation,7,10002
+1133,Public relations and communications directors,4,4-digit occupation,8,10002
+1134,Purchasing managers and directors,4,4-digit occupation,9,10002
+1135,Charitable organisation managers and directors,4,4-digit occupation,10,10002
+1136,Human resource managers and directors,4,4-digit occupation,11,10002
+1137,Information technology directors,4,4-digit occupation,12,10002
+1139,Functional managers and directors n.e.c.,4,4-digit occupation,13,10002
+114,"Directors in Logistics, Warehousing and Transport",3,3-digit occupation,10003,100000
+1140,"Directors in logistics, warehousing and transport",4,4-digit occupation,14,10003
+115,Managers and Directors in Retail and Wholesale,3,3-digit occupation,10004,100000
+1150,Managers and directors in retail and wholesale,4,4-digit occupation,15,10004
+116,Senior Officers in Protective Services,3,3-digit occupation,10005,100000
+1161,Officers in armed forces,4,4-digit occupation,16,10005
+1162,Senior police officers,4,4-digit occupation,17,10005
+1163,"Senior officers in fire, ambulance, prison and related services",4,4-digit occupation,18,10005
+117,Health and Social Services Managers and Directors,3,3-digit occupation,10006,100000
+1171,Health services and public health managers and directors,4,4-digit occupation,19,10006
+1172,Social services managers and directors,4,4-digit occupation,20,10006
+12,Other Managers And Proprietors,2,2-digit occupation,100001,1000001
+121,Managers and Proprietors in Agriculture Related Services,3,3-digit occupation,10007,100001
+1211,Managers and proprietors in agriculture and horticulture,4,4-digit occupation,21,10007
+1212,"Managers and proprietors in forestry, fishing and related services",4,4-digit occupation,22,10007
+122,Managers and Proprietors in Hospitality and Leisure Services,3,3-digit occupation,10008,100001
+1221,Hotel and accommodation managers and proprietors,4,4-digit occupation,23,10008
+1222,Restaurant and catering establishment managers and proprietors,4,4-digit occupation,24,10008
+1223,Publicans and managers of licensed premises,4,4-digit occupation,25,10008
+1224,Leisure and sports managers,4,4-digit occupation,26,10008
+1225,Travel agency managers and proprietors,4,4-digit occupation,27,10008
+123,Managers and Proprietors in Health and Care Services,3,3-digit occupation,10009,100001
+1231,Health care practice managers,4,4-digit occupation,28,10009
+1232,"Residential, day and domiciliary care managers and proprietors",4,4-digit occupation,29,10009
+1233,Early education and childcare services proprietors,4,4-digit occupation,30,10009
+124,"Managers in Logistics, Warehousing and Transport",3,3-digit occupation,10010,100001
+1241,Managers in transport and distribution,4,4-digit occupation,31,10010
+1242,Managers in storage and warehousing,4,4-digit occupation,32,10010
+1243,Managers in logistics,4,4-digit occupation,33,10010
+125,Managers and Proprietors in Other Services,3,3-digit occupation,10011,100001
+1251,"Property, housing and estate managers",4,4-digit occupation,34,10011
+1252,Garage managers and proprietors,4,4-digit occupation,35,10011
+1253,Hairdressing and beauty salon managers and proprietors,4,4-digit occupation,36,10011
+1254,Waste disposal and environmental services managers,4,4-digit occupation,37,10011
+1255,Managers and directors in the creative industries,4,4-digit occupation,38,10011
+1256,Betting shop and gambling establishment managers,4,4-digit occupation,39,10011
+1257,Hire services managers and proprietors,4,4-digit occupation,40,10011
+1258,Directors in consultancy services,4,4-digit occupation,41,10011
+1259,Managers and proprietors in other services n.e.c.,4,4-digit occupation,42,10011
+2,Professional Occupations,1,1-digit occupation,2000000,0
+21,"Science, Research, Engineering And Technology Professionals",2,2-digit occupation,200000,2000000
+211,Natural and Social Science Professionals,3,3-digit occupation,10012,200000
+2111,Chemical scientists,4,4-digit occupation,43,10012
+2112,Biological scientists,4,4-digit occupation,44,10012
+2113,Biochemists and biomedical scientists,4,4-digit occupation,45,10012
+2114,Physical scientists,4,4-digit occupation,46,10012
+2115,Social and humanities scientists,4,4-digit occupation,47,10012
+2119,Natural and social science professionals n.e.c.,4,4-digit occupation,48,10012
+212,Engineering Professionals,3,3-digit occupation,10013,200000
+2121,Civil engineers,4,4-digit occupation,49,10013
+2122,Mechanical engineers,4,4-digit occupation,50,10013
+2123,Electrical engineers,4,4-digit occupation,51,10013
+2124,Electronics engineers,4,4-digit occupation,52,10013
+2125,Production and process engineers,4,4-digit occupation,53,10013
+2126,Aerospace engineers,4,4-digit occupation,54,10013
+2127,Engineering project managers and project engineers,4,4-digit occupation,55,10013
+2129,Engineering professionals n.e.c.,4,4-digit occupation,56,10013
+213,Information Technology Professionals,3,3-digit occupation,10014,200000
+2131,IT project managers,4,4-digit occupation,57,10014
+2132,IT managers,4,4-digit occupation,58,10014
+2133,"IT business analysts, architects and systems designers",4,4-digit occupation,59,10014
+2134,Programmers and software development professionals,4,4-digit occupation,60,10014
+2135,Cyber security professionals,4,4-digit occupation,61,10014
+2136,IT quality and testing professionals,4,4-digit occupation,62,10014
+2137,IT network professionals,4,4-digit occupation,63,10014
+2139,Information technology professionals n.e.c.,4,4-digit occupation,64,10014
+214,Web and Multimedia Design Professionals,3,3-digit occupation,10015,200000
+2141,Web design professionals,4,4-digit occupation,65,10015
+2142,Graphic and multimedia designers,4,4-digit occupation,66,10015
+215,Conservation and Environment Professionals,3,3-digit occupation,10016,200000
+2151,Conservation professionals,4,4-digit occupation,67,10016
+2152,Environment professionals,4,4-digit occupation,68,10016
+216,Research and Development (R&D) and Other Research Professionals,3,3-digit occupation,10017,200000
+2161,Research and development (R&D) managers,4,4-digit occupation,69,10017
+2162,"Other researchers, unspecified discipline",4,4-digit occupation,70,10017
+22,Health Professionals,2,2-digit occupation,200001,2000000
+221,Medical Practitioners,3,3-digit occupation,10018,200001
+2211,Generalist medical practitioners,4,4-digit occupation,71,10018
+2212,Specialist medical practitioners,4,4-digit occupation,72,10018
+222,Therapy Professionals,3,3-digit occupation,10019,200001
+2221,Physiotherapists,4,4-digit occupation,73,10019
+2222,Occupational therapists,4,4-digit occupation,74,10019
+2223,Speech and language therapists,4,4-digit occupation,75,10019
+2224,Psychotherapists and cognitive behaviour therapists,4,4-digit occupation,76,10019
+2225,Clinical psychologists,4,4-digit occupation,77,10019
+2226,Other psychologists,4,4-digit occupation,78,10019
+2229,Therapy professionals n.e.c.,4,4-digit occupation,79,10019
+223,Nursing Professionals,3,3-digit occupation,10020,200001
+2231,Midwifery nurses,4,4-digit occupation,80,10020
+2232,Community nurses,4,4-digit occupation,81,10020
+2233,Specialist nurses,4,4-digit occupation,82,10020
+2234,Nurse practitioners,4,4-digit occupation,83,10020
+2235,Mental health nurses,4,4-digit occupation,84,10020
+2236,Children's nurses,4,4-digit occupation,85,10020
+2237,Other nursing professionals,4,4-digit occupation,86,10020
+224,Veterinarians,3,3-digit occupation,10021,200001
+2240,Veterinarians,4,4-digit occupation,87,10021
+225,Other Health Professionals,3,3-digit occupation,10022,200001
+2251,Pharmacists,4,4-digit occupation,88,10022
+2252,Optometrists,4,4-digit occupation,89,10022
+2253,Dental practitioners,4,4-digit occupation,90,10022
+2254,Medical radiographers,4,4-digit occupation,91,10022
+2255,Paramedics,4,4-digit occupation,92,10022
+2256,Podiatrists,4,4-digit occupation,93,10022
+2259,Other health professionals n.e.c.,4,4-digit occupation,94,10022
+23,Teaching And Other Educational Professionals,2,2-digit occupation,200002,2000000
+231,Teaching Professionals,3,3-digit occupation,10023,200002
+2311,Higher education teaching professionals,4,4-digit occupation,95,10023
+2312,Further education teaching professionals,4,4-digit occupation,96,10023
+2313,Secondary education teaching professionals,4,4-digit occupation,97,10023
+2314,Primary education teaching professionals,4,4-digit occupation,98,10023
+2315,Nursery education teaching professionals,4,4-digit occupation,99,10023
+2316,Special needs education teaching professionals,4,4-digit occupation,100,10023
+2317,Teachers of English as a foreign language,4,4-digit occupation,101,10023
+2319,Teaching professionals n.e.c.,4,4-digit occupation,102,10023
+232,Other Educational Professionals,3,3-digit occupation,10024,200002
+2321,Head teachers and principals,4,4-digit occupation,103,10024
+2322,Education managers,4,4-digit occupation,104,10024
+2323,Education advisers and school inspectors,4,4-digit occupation,105,10024
+2324,Early education and childcare services managers,4,4-digit occupation,106,10024
+2329,Other educational professionals n.e.c,4,4-digit occupation,107,10024
+24,"Business, Media And Public Service Professionals",2,2-digit occupation,200003,2000000
+241,Legal Professionals,3,3-digit occupation,10025,200003
+2411,Barristers and judges,4,4-digit occupation,108,10025
+2412,Solicitors and lawyers,4,4-digit occupation,109,10025
+2419,Legal professionals n.e.c.,4,4-digit occupation,110,10025
+242,Finance Professionals,3,3-digit occupation,10026,200003
+2421,Chartered and certified accountants,4,4-digit occupation,111,10026
+2422,Finance and investment analysts and advisers,4,4-digit occupation,112,10026
+2423,Taxation experts,4,4-digit occupation,113,10026
+243,"Business, Research and Administrative Professionals",3,3-digit occupation,10027,200003
+2431,Management consultants and business analysts,4,4-digit occupation,114,10027
+2432,Marketing and commercial managers,4,4-digit occupation,115,10027
+2433,"Actuaries, economists and statisticians",4,4-digit occupation,116,10027
+2434,Business and related research professionals,4,4-digit occupation,117,10027
+2435,Professional/Chartered company secretaries,4,4-digit occupation,118,10027
+2439,"Business, research and administrative professionals n.e.c.",4,4-digit occupation,119,10027
+244,Business and Financial Project Management Professionals,3,3-digit occupation,10028,200003
+2440,Business and financial project management professionals,4,4-digit occupation,120,10028
+245,"Architects, Chartered Architectural Technologists, Planning Officers, Surveyors and Construction Professionals",3,3-digit occupation,10029,200003
+2451,Architects,4,4-digit occupation,121,10029
+2452,"Chartered architectural technologists, planning officers and consultants",4,4-digit occupation,122,10029
+2453,Quantity surveyors,4,4-digit occupation,123,10029
+2454,Chartered surveyors,4,4-digit occupation,124,10029
+2455,Construction project managers and related professionals,4,4-digit occupation,125,10029
+246,Welfare Professionals,3,3-digit occupation,10030,200003
+2461,Social workers,4,4-digit occupation,126,10030
+2462,Probation officers,4,4-digit occupation,127,10030
+2463,Clergy,4,4-digit occupation,128,10030
+2464,Youth work professionals,4,4-digit occupation,129,10030
+2469,Welfare professionals n.e.c.,4,4-digit occupation,130,10030
+247,Librarians and Related Professionals,3,3-digit occupation,10031,200003
+2471,Librarians,4,4-digit occupation,131,10031
+2472,Archivists and curators,4,4-digit occupation,132,10031
+248,Quality and Regulatory Professionals,3,3-digit occupation,10032,200003
+2481,Quality control and planning engineers,4,4-digit occupation,133,10032
+2482,Quality assurance and regulatory professionals,4,4-digit occupation,134,10032
+2483,Environmental health professionals,4,4-digit occupation,135,10032
+249,Media Professionals,3,3-digit occupation,10033,200003
+2491,Newspaper and periodical editors,4,4-digit occupation,136,10033
+2492,Newspaper and periodical journalists and reporters,4,4-digit occupation,137,10033
+2493,Public relations professionals,4,4-digit occupation,138,10033
+2494,Advertising accounts managers and creative directors,4,4-digit occupation,139,10033
+3,Associate Professional Occupations,1,1-digit occupation,3000000,0
+31,"Science, Engineering And Technology Associate Professionals",2,2-digit occupation,300000,3000000
+311,"Science, Engineering and Production Technicians",3,3-digit occupation,10034,300000
+3111,Laboratory technicians,4,4-digit occupation,140,10034
+3112,Electrical and electronics technicians,4,4-digit occupation,141,10034
+3113,Engineering technicians,4,4-digit occupation,142,10034
+3114,Building and civil engineering technicians,4,4-digit occupation,143,10034
+3115,Quality assurance technicians,4,4-digit occupation,144,10034
+3116,"Planning, process and production technicians",4,4-digit occupation,145,10034
+3119,"Science, engineering and production technicians n.e.c.",4,4-digit occupation,146,10034
+312,"CAD, Drawing and Architectural Technicians",3,3-digit occupation,10035,300000
+3120,"CAD, drawing and architectural technicians",4,4-digit occupation,147,10035
+313,Information Technology Technicians,3,3-digit occupation,10036,300000
+3131,IT operations technicians,4,4-digit occupation,148,10036
+3132,IT user support technicians,4,4-digit occupation,149,10036
+3133,Database administrators and web content technicians,4,4-digit occupation,150,10036
+32,Health And Social Care Associate Professionals,2,2-digit occupation,300001,3000000
+321,Health Associate Professionals,3,3-digit occupation,10037,300001
+3211,Dispensing opticians,4,4-digit occupation,151,10037
+3212,Pharmaceutical technicians,4,4-digit occupation,152,10037
+3213,Medical and dental technicians,4,4-digit occupation,153,10037
+3214,Complementary health associate professionals,4,4-digit occupation,154,10037
+3219,Health associate professionals n.e.c.,4,4-digit occupation,155,10037
+322,Welfare and Housing Associate Professionals,3,3-digit occupation,10038,300001
+3221,Youth and community workers,4,4-digit occupation,156,10038
+3222,Child and early years officers,4,4-digit occupation,157,10038
+3223,Housing officers,4,4-digit occupation,158,10038
+3224,Counsellors,4,4-digit occupation,159,10038
+3229,Welfare and housing associate professionals n.e.c.,4,4-digit occupation,160,10038
+323,Teaching and Childcare Associate Professionals,3,3-digit occupation,10039,300001
+3231,Higher level teaching assistants,4,4-digit occupation,161,10039
+3232,Early education and childcare practitioners,4,4-digit occupation,162,10039
+324,Veterinary nurses,3,3-digit occupation,10040,300001
+3240,Veterinary nurses,4,4-digit occupation,163,10040
+33,Protective Service Occupations,2,2-digit occupation,300002,3000000
+331,Protective Service Occupations,3,3-digit occupation,10041,300002
+3311,Non-commissioned officers and other ranks,4,4-digit occupation,164,10041
+3312,Police officers (sergeant and below),4,4-digit occupation,165,10041
+3313,Fire service officers (watch manager and below),4,4-digit occupation,166,10041
+3314,Prison service officers (below principal officer),4,4-digit occupation,167,10041
+3319,Protective service associate professionals n.e.c.,4,4-digit occupation,168,10041
+34,"Culture, Media And Sports Occupations",2,2-digit occupation,300003,3000000
+341,"Artistic, Literary and Media Occupations",3,3-digit occupation,10042,300003
+3411,Artists,4,4-digit occupation,169,10042
+3412,"Authors, writers and translators",4,4-digit occupation,170,10042
+3413,"Actors, entertainers and presenters",4,4-digit occupation,171,10042
+3414,Dancers and choreographers,4,4-digit occupation,172,10042
+3415,Musicians,4,4-digit occupation,173,10042
+3416,"Arts officers, producers and directors",4,4-digit occupation,174,10042
+3417,"Photographers, audio-visual and broadcasting equipment operators",4,4-digit occupation,175,10042
+342,Design Occupations,3,3-digit occupation,10043,300003
+3421,Interior designers,4,4-digit occupation,176,10043
+3422,"Clothing, fashion and accessories designers",4,4-digit occupation,177,10043
+3429,Design occupations n.e.c.,4,4-digit occupation,178,10043
+343,Sports and Fitness Occupations,3,3-digit occupation,10044,300003
+3431,Sports players,4,4-digit occupation,179,10044
+3432,"Sports coaches, instructors and officials",4,4-digit occupation,180,10044
+3433,Fitness and wellbeing instructors,4,4-digit occupation,181,10044
+35,Business And Public Service Associate Professionals,2,2-digit occupation,300004,3000000
+351,Transport Associate Professionals,3,3-digit occupation,10045,300004
+3511,Aircraft pilots and air traffic controllers,4,4-digit occupation,182,10045
+3512,Ship and hovercraft officers,4,4-digit occupation,183,10045
+352,Legal Associate Professionals,3,3-digit occupation,10046,300004
+3520,Legal associate professionals,4,4-digit occupation,184,10046
+353,Finance Associate Professionals,3,3-digit occupation,10047,300004
+3531,Brokers,4,4-digit occupation,185,10047
+3532,Insurance underwriters,4,4-digit occupation,186,10047
+3533,Financial and accounting technicians,4,4-digit occupation,187,10047
+3534,Financial accounts managers,4,4-digit occupation,188,10047
+354,Business Associate Professionals,3,3-digit occupation,10048,300004
+3541,"Estimators, valuers and assessors",4,4-digit occupation,189,10048
+3542,Importers and exporters,4,4-digit occupation,190,10048
+3543,Project support officers,4,4-digit occupation,191,10048
+3544,Data analysts,4,4-digit occupation,192,10048
+3549,Business associate professionals n.e.c.,4,4-digit occupation,193,10048
+355,"Sales, Marketing and Related Associate Professionals",3,3-digit occupation,10049,300004
+3551,Buyers and procurement officers,4,4-digit occupation,194,10049
+3552,Business sales executives,4,4-digit occupation,195,10049
+3553,Merchandisers,4,4-digit occupation,196,10049
+3554,Marketing associate professionals,4,4-digit occupation,197,10049
+3555,Estate agents and auctioneers,4,4-digit occupation,198,10049
+3556,Sales accounts and business development managers,4,4-digit occupation,199,10049
+3557,Events managers and organisers,4,4-digit occupation,200,10049
+356,Public Services Associate Professionals,3,3-digit occupation,10050,300004
+3560,Public services associate professionals,4,4-digit occupation,201,10050
+357,"HR, Training and Other Vocational Associate Guidance Professionals",3,3-digit occupation,10051,300004
+3571,Human resources and industrial relations officers,4,4-digit occupation,202,10051
+3572,Careers advisers and vocational guidance specialists,4,4-digit occupation,203,10051
+3573,Information technology trainers,4,4-digit occupation,204,10051
+3574,Other vocational and industrial trainers,4,4-digit occupation,205,10051
+358,Regulatory Associate Professionals,3,3-digit occupation,10052,300004
+3581,Inspectors of standards and regulations,4,4-digit occupation,206,10052
+3582,Health and safety managers and officers,4,4-digit occupation,207,10052
+4,Administrative And Secretarial Occupations,1,1-digit occupation,4000000,0
+41,Administrative Occupations,2,2-digit occupation,400000,4000000
+411,Administrative Occupations: Government and Related Organisations,3,3-digit occupation,10053,400000
+4111,National government administrative occupations,4,4-digit occupation,208,10053
+4112,Local government administrative occupations,4,4-digit occupation,209,10053
+4113,Officers of non-governmental organisations,4,4-digit occupation,210,10053
+412,Administrative Occupations: Finance,3,3-digit occupation,10054,400000
+4121,Credit controllers,4,4-digit occupation,211,10054
+4122,"Book-keepers, payroll managers and wages clerks",4,4-digit occupation,212,10054
+4123,Bank and post office clerks,4,4-digit occupation,213,10054
+4124,Finance officers,4,4-digit occupation,214,10054
+4129,Financial administrative occupations n.e.c.,4,4-digit occupation,215,10054
+413,Administrative Occupations: Records,3,3-digit occupation,10055,400000
+4131,Records clerks and assistants,4,4-digit occupation,216,10055
+4132,Pensions and insurance clerks and assistants,4,4-digit occupation,217,10055
+4133,Stock control clerks and assistants,4,4-digit occupation,218,10055
+4134,Transport and distribution clerks and assistants,4,4-digit occupation,219,10055
+4135,Library clerks and assistants,4,4-digit occupation,220,10055
+4136,Human resources administrative occupations,4,4-digit occupation,221,10055
+414,Administrative Occupations: Office Managers and Supervisors,3,3-digit occupation,10056,400000
+4141,Office managers,4,4-digit occupation,222,10056
+4142,Office supervisors,4,4-digit occupation,223,10056
+4143,Customer service managers,4,4-digit occupation,224,10056
+415,Other Administrative Occupations,3,3-digit occupation,10057,400000
+4151,Sales administrators,4,4-digit occupation,225,10057
+4152,Data entry administrators,4,4-digit occupation,226,10057
+4159,Other administrative occupations n.e.c.,4,4-digit occupation,227,10057
+42,Secretarial And Related Occupations,2,2-digit occupation,400001,4000000
+421,Secretarial and Related Occupations,3,3-digit occupation,10058,400001
+4211,Medical secretaries,4,4-digit occupation,228,10058
+4212,Legal secretaries,4,4-digit occupation,229,10058
+4213,School secretaries,4,4-digit occupation,230,10058
+4214,Company secretaries and administrators,4,4-digit occupation,231,10058
+4215,Personal assistants and other secretaries,4,4-digit occupation,232,10058
+4216,Receptionists,4,4-digit occupation,233,10058
+4217,Typists and related keyboard occupations,4,4-digit occupation,234,10058
+5,Skilled Trades Occupations,1,1-digit occupation,5000000,0
+51,Skilled Agricultural And Related Trades,2,2-digit occupation,500000,5000000
+511,Agricultural and Related Trades,3,3-digit occupation,10059,500000
+5111,Farmers,4,4-digit occupation,235,10059
+5112,Horticultural trades,4,4-digit occupation,236,10059
+5113,Gardeners and landscape gardeners,4,4-digit occupation,237,10059
+5114,Groundsmen and greenkeepers,4,4-digit occupation,238,10059
+5119,Agricultural and fishing trades n.e.c.,4,4-digit occupation,239,10059
+52,"Skilled Metal, Electrical And Electronic Trades",2,2-digit occupation,500001,5000000
+521,"Metal Forming, Welding and Related Trades",3,3-digit occupation,10060,500001
+5211,Sheet metal workers,4,4-digit occupation,240,10060
+5212,"Metal plate workers, smiths, moulders and related occupations",4,4-digit occupation,241,10060
+5213,Welding trades,4,4-digit occupation,242,10060
+5214,Pipe fitters,4,4-digit occupation,243,10060
+522,"Metal Machining, Fitting and Instrument Making Trades",3,3-digit occupation,10061,500001
+5221,Metal machining setters and setter-operators,4,4-digit occupation,244,10061
+5222,"Tool makers, tool fitters and markers-out",4,4-digit occupation,245,10061
+5223,Metal working production and maintenance fitters,4,4-digit occupation,246,10061
+5224,Precision instrument makers and repairers,4,4-digit occupation,247,10061
+5225,Air-conditioning and refrigeration installers and repairers,4,4-digit occupation,248,10061
+523,Vehicle Trades,3,3-digit occupation,10062,500001
+5231,"Vehicle technicians, mechanics and electricians",4,4-digit occupation,249,10062
+5232,Vehicle body builders and repairers,4,4-digit occupation,250,10062
+5233,Vehicle paint technicians,4,4-digit occupation,251,10062
+5234,Aircraft maintenance and related trades,4,4-digit occupation,252,10062
+5235,Boat and ship builders and repairers,4,4-digit occupation,253,10062
+5236,Rail and rolling stock builders and repairers,4,4-digit occupation,254,10062
+524,Electrical and Electronic Trades,3,3-digit occupation,10063,500001
+5241,Electricians and electrical fitters,4,4-digit occupation,255,10063
+5242,Telecoms and related network installers and repairers,4,4-digit occupation,256,10063
+5243,"TV, video and audio servicers and repairers",4,4-digit occupation,257,10063
+5244,Computer system and equipment installers and servicers,4,4-digit occupation,258,10063
+5245,Security system installers and repairers,4,4-digit occupation,259,10063
+5246,Electrical service and maintenance mechanics and repairers,4,4-digit occupation,260,10063
+5249,Electrical and electronic trades n.e.c.,4,4-digit occupation,261,10063
+525,"Skilled Metal, Electrical and Electronic Trades Supervisors",3,3-digit occupation,10064,500001
+5250,"Skilled metal, electrical and electronic trades supervisors",4,4-digit occupation,262,10064
+53,Skilled Construction And Building Trades,2,2-digit occupation,500002,5000000
+531,Construction and Building Trades,3,3-digit occupation,10065,500002
+5311,Steel erectors,4,4-digit occupation,263,10065
+5312,Stonemasons and related trades,4,4-digit occupation,264,10065
+5313,Bricklayers,4,4-digit occupation,265,10065
+5314,"Roofers, roof tilers and slaters",4,4-digit occupation,266,10065
+5315,Plumbers & heating and ventilating installers and repairers,4,4-digit occupation,267,10065
+5316,Carpenters and joiners,4,4-digit occupation,268,10065
+5317,"Glaziers, window fabricators and fitters",4,4-digit occupation,269,10065
+5319,Construction and building trades n.e.c.,4,4-digit occupation,270,10065
+532,Building Finishing Trades,3,3-digit occupation,10066,500002
+5321,Plasterers,4,4-digit occupation,271,10066
+5322,Floorers and wall tilers,4,4-digit occupation,272,10066
+5323,Painters and decorators,4,4-digit occupation,273,10066
+533,Construction and Building Trades Supervisors,3,3-digit occupation,10067,500002
+5330,Construction and building trades supervisors,4,4-digit occupation,274,10067
+54,"Textiles, Printing And Other Skilled Trades",2,2-digit occupation,500003,5000000
+541,Textiles and Garments Trades,3,3-digit occupation,10068,500003
+5411,Upholsterers,4,4-digit occupation,275,10068
+5412,Footwear and leather working trades,4,4-digit occupation,276,10068
+5413,Tailors and dressmakers,4,4-digit occupation,277,10068
+5419,"Textiles, garments and related trades n.e.c.",4,4-digit occupation,278,10068
+542,Printing Trades,3,3-digit occupation,10069,500003
+5421,Pre-press technicians,4,4-digit occupation,279,10069
+5422,Printers,4,4-digit occupation,280,10069
+5423,Print finishing and binding workers,4,4-digit occupation,281,10069
+543,Food Preparation and Hospitality Trades,3,3-digit occupation,10070,500003
+5431,Butchers,4,4-digit occupation,282,10070
+5432,Bakers and flour confectioners,4,4-digit occupation,283,10070
+5433,Fishmongers and poultry dressers,4,4-digit occupation,284,10070
+5434,Chefs,4,4-digit occupation,285,10070
+5435,Cooks,4,4-digit occupation,286,10070
+5436,Catering and bar managers,4,4-digit occupation,287,10070
+544,Other Skilled Trades,3,3-digit occupation,10071,500003
+5441,"Glass and ceramics makers, decorators and finishers",4,4-digit occupation,288,10071
+5442,Furniture makers and other craft woodworkers,4,4-digit occupation,289,10071
+5443,Florists,4,4-digit occupation,290,10071
+5449,Other skilled trades n.e.c.,4,4-digit occupation,291,10071
+6,"Caring, Leisure And Other Service Occupations",1,1-digit occupation,6000000,0
+61,Caring Personal Service Occupations,2,2-digit occupation,600000,6000000
+611,Teaching and Childcare Support Occupations,3,3-digit occupation,10072,600000
+6111,Early education and childcare assistants,4,4-digit occupation,292,10072
+6112,Teaching assistants,4,4-digit occupation,293,10072
+6113,Educational support assistants,4,4-digit occupation,294,10072
+6114,Childminders,4,4-digit occupation,295,10072
+6116,Nannies and au pairs,4,4-digit occupation,296,10072
+6117,Playworkers,4,4-digit occupation,297,10072
+612,Animal Care and Control Services,3,3-digit occupation,10073,600000
+6121,Pest control officers,4,4-digit occupation,298,10073
+6129,Animal care services occupations n.e.c.,4,4-digit occupation,299,10073
+613,Caring Personal Services,3,3-digit occupation,10074,600000
+6131,Nursing auxiliaries and assistants,4,4-digit occupation,300,10074
+6132,Ambulance staff (excluding paramedics),4,4-digit occupation,301,10074
+6133,Dental nurses,4,4-digit occupation,302,10074
+6134,Houseparents and residential wardens,4,4-digit occupation,303,10074
+6135,Care workers and home carers,4,4-digit occupation,304,10074
+6136,Senior care workers,4,4-digit occupation,305,10074
+6137,Care escorts,4,4-digit occupation,306,10074
+6138,"Undertakers, mortuary and crematorium assistants",4,4-digit occupation,307,10074
+62,"Leisure, Travel And Related Personal Service Occupations",2,2-digit occupation,600001,6000000
+621,Leisure and Travel Services,3,3-digit occupation,10075,600001
+6211,Sports and leisure assistants,4,4-digit occupation,308,10075
+6212,Travel agents,4,4-digit occupation,309,10075
+6213,Air travel assistants,4,4-digit occupation,310,10075
+6214,Rail travel assistants,4,4-digit occupation,311,10075
+6219,Leisure and travel service occupations n.e.c.,4,4-digit occupation,312,10075
+622,Hairdressers and Related Services,3,3-digit occupation,10076,600001
+6221,Hairdressers and barbers,4,4-digit occupation,313,10076
+6222,Beauticians and related occupations,4,4-digit occupation,314,10076
+623,Housekeeping and Related Services,3,3-digit occupation,10077,600001
+6231,Housekeepers and related occupations,4,4-digit occupation,315,10077
+6232,Caretakers,4,4-digit occupation,316,10077
+624,Cleaning and Housekeeping Managers and Supervisors,3,3-digit occupation,10078,600001
+6240,Cleaning and housekeeping managers and supervisors,4,4-digit occupation,317,10078
+625,Bed and Breakfast and Guest House Owners and Proprietors,3,3-digit occupation,10079,600001
+6250,Bed and breakfast and guest house owners and proprietors,4,4-digit occupation,318,10079
+63,Community And Civil Enforcement Occupations,2,2-digit occupation,600002,6000000
+631,Community and Civil Enforcement Occupations,3,3-digit occupation,10080,600002
+6311,Police community support officers,4,4-digit occupation,319,10080
+6312,Parking and civil enforcement occupations,4,4-digit occupation,320,10080
+7,Sales And Customer Service Occupations,1,1-digit occupation,7000000,0
+71,Sales Occupations,2,2-digit occupation,700000,7000000
+711,Sales Assistants and Retail Cashiers,3,3-digit occupation,10081,700000
+7111,Sales and retail assistants,4,4-digit occupation,321,10081
+7112,Retail cashiers and check-out operators,4,4-digit occupation,322,10081
+7113,Telephone salespersons,4,4-digit occupation,323,10081
+7114,Pharmacy and optical dispensing assistants,4,4-digit occupation,324,10081
+7115,Vehicle and parts salespersons and advisers,4,4-digit occupation,325,10081
+712,Sales Related Occupations,3,3-digit occupation,10082,700000
+7121,Collector salespersons and credit agents,4,4-digit occupation,326,10082
+7122,"Debt, rent and other cash collectors",4,4-digit occupation,327,10082
+7123,Roundspersons and van salespersons,4,4-digit occupation,328,10082
+7124,Market and street traders and assistants,4,4-digit occupation,329,10082
+7125,Visual merchandisers and related occupations,4,4-digit occupation,330,10082
+7129,Sales related occupations n.e.c.,4,4-digit occupation,331,10082
+713,Shopkeepers and Sales Supervisors,3,3-digit occupation,10083,700000
+7131,Shopkeepers and owners - retail and wholesale,4,4-digit occupation,332,10083
+7132,Sales supervisors - retail and wholesale,4,4-digit occupation,333,10083
+72,Customer Service Occupations,2,2-digit occupation,700001,7000000
+721,Customer Service Occupations,3,3-digit occupation,10084,700001
+7211,Call and contact centre occupations,4,4-digit occupation,334,10084
+7212,Telephonists,4,4-digit occupation,335,10084
+7213,Communication operators,4,4-digit occupation,336,10084
+7214,Market research interviewers,4,4-digit occupation,337,10084
+7219,Customer service occupations n.e.c.,4,4-digit occupation,338,10084
+722,Customer Service Supervisors,3,3-digit occupation,10085,700001
+7220,Customer service supervisors,4,4-digit occupation,339,10085
+8,"Process, Plant And Machine Operatives",1,1-digit occupation,8000000,0
+81,"Process, Plant And Machine Operatives",2,2-digit occupation,800000,8000000
+811,Process Operatives,3,3-digit occupation,10086,800000
+8111,"Food, drink and tobacco process operatives",4,4-digit occupation,340,10086
+8112,Textile process operatives,4,4-digit occupation,341,10086
+8113,Chemical and related process operatives,4,4-digit occupation,342,10086
+8114,Plastics process operatives,4,4-digit occupation,343,10086
+8115,Metal making and treating process operatives,4,4-digit occupation,344,10086
+8119,Process operatives n.e.c.,4,4-digit occupation,345,10086
+812,Metal Working Machine Operatives,3,3-digit occupation,10087,800000
+8120,Metal working machine operatives,4,4-digit occupation,346,10087
+813,Plant and Machine Operatives,3,3-digit occupation,10088,800000
+8131,Paper and wood machine operatives,4,4-digit occupation,347,10088
+8132,Mining and quarry workers and related operatives,4,4-digit occupation,348,10088
+8133,Energy plant operatives,4,4-digit occupation,349,10088
+8134,Water and sewerage plant operatives,4,4-digit occupation,350,10088
+8135,Printing machine assistants,4,4-digit occupation,351,10088
+8139,Plant and machine operatives n.e.c.,4,4-digit occupation,352,10088
+814,Assemblers and Routine Operatives,3,3-digit occupation,10089,800000
+8141,Assemblers (electrical and electronic products),4,4-digit occupation,353,10089
+8142,Assemblers (vehicles and metal goods),4,4-digit occupation,354,10089
+8143,Routine inspectors and testers,4,4-digit occupation,355,10089
+8144,"Weighers, graders and sorters",4,4-digit occupation,356,10089
+8145,"Tyre, exhaust and windscreen fitters",4,4-digit occupation,357,10089
+8146,Sewing machinists,4,4-digit occupation,358,10089
+8149,Assemblers and routine operatives n.e.c.,4,4-digit occupation,359,10089
+815,Construction Operatives,3,3-digit occupation,10090,800000
+8151,"Scaffolders, stagers and riggers",4,4-digit occupation,360,10090
+8152,Road construction operatives,4,4-digit occupation,361,10090
+8153,Rail construction and maintenance operatives,4,4-digit occupation,362,10090
+8159,Construction operatives n.e.c.,4,4-digit occupation,363,10090
+816,"Production, Factory and Assembly Supervisors",3,3-digit occupation,10091,800000
+8160,"Production, factory and assembly supervisors",4,4-digit occupation,364,10091
+82,Transport And Mobile Machine Drivers And Operatives,2,2-digit occupation,800001,8000000
+821,Road Transport Drivers,3,3-digit occupation,10092,800001
+8211,Large goods vehicle drivers,4,4-digit occupation,365,10092
+8212,Bus and coach drivers,4,4-digit occupation,366,10092
+8213,Taxi and cab drivers and chauffeurs,4,4-digit occupation,367,10092
+8214,Delivery drivers and couriers,4,4-digit occupation,368,10092
+8215,Driving instructors,4,4-digit occupation,369,10092
+8219,Road transport drivers n.e.c.,4,4-digit occupation,370,10092
+822,Mobile Machine Drivers and Operatives,3,3-digit occupation,10093,800001
+8221,Crane drivers,4,4-digit occupation,371,10093
+8222,Fork-lift truck drivers,4,4-digit occupation,372,10093
+8229,Mobile machine drivers and operatives n.e.c.,4,4-digit occupation,373,10093
+823,Other Drivers and Transport Operatives,3,3-digit occupation,10094,800001
+8231,Train and tram drivers,4,4-digit occupation,374,10094
+8232,Marine and waterways transport operatives,4,4-digit occupation,375,10094
+8233,Air transport operatives,4,4-digit occupation,376,10094
+8234,Rail transport operatives,4,4-digit occupation,377,10094
+8239,Other drivers and transport operatives n.e.c.,4,4-digit occupation,378,10094
+9,Elementary Occupations,1,1-digit occupation,9000000,0
+91,Elementary Trades And Related Occupations,2,2-digit occupation,900000,9000000
+911,Elementary Agricultural Occupations,3,3-digit occupation,10095,900000
+9111,Farm workers,4,4-digit occupation,379,10095
+9112,Forestry and related workers,4,4-digit occupation,380,10095
+9119,Fishing and other elementary agriculture occupations n.e.c.,4,4-digit occupation,381,10095
+912,Elementary Construction Occupations,3,3-digit occupation,10096,900000
+9121,Groundworkers,4,4-digit occupation,382,10096
+9129,Elementary construction occupations n.e.c.,4,4-digit occupation,383,10096
+913,Elementary Process Plant Occupations,3,3-digit occupation,10097,900000
+9131,Industrial cleaning process occupations,4,4-digit occupation,384,10097
+9132,"Packers, bottlers, canners and fillers",4,4-digit occupation,385,10097
+9139,Elementary process plant occupations n.e.c.,4,4-digit occupation,386,10097
+92,Elementary Administration And Service Occupations,2,2-digit occupation,900001,9000000
+921,Elementary Administration Occupations,3,3-digit occupation,10098,900001
+9211,"Postal workers, mail sorters and messengers",4,4-digit occupation,387,10098
+9219,Elementary administration occupations n.e.c.,4,4-digit occupation,388,10098
+922,Elementary Cleaning Occupations,3,3-digit occupation,10099,900001
+9221,Window cleaners,4,4-digit occupation,389,10099
+9222,Street cleaners,4,4-digit occupation,390,10099
+9223,Cleaners and domestics,4,4-digit occupation,391,10099
+9224,"Launderers, dry cleaners and pressers",4,4-digit occupation,392,10099
+9225,Refuse and salvage occupations,4,4-digit occupation,393,10099
+9226,Vehicle valeters and cleaners,4,4-digit occupation,394,10099
+9229,Elementary cleaning occupations n.e.c.,4,4-digit occupation,395,10099
+923,Elementary Security Occupations,3,3-digit occupation,10100,900001
+9231,Security guards and related occupations,4,4-digit occupation,396,10100
+9232,School midday and crossing patrol occupations,4,4-digit occupation,397,10100
+9233,Exam invigilators,4,4-digit occupation,398,10100
+924,Elementary Sales Occupations,3,3-digit occupation,10101,900001
+9241,Shelf fillers,4,4-digit occupation,399,10101
+9249,Elementary sales occupations n.e.c.,4,4-digit occupation,400,10101
+925,Elementary Storage Occupations,3,3-digit occupation,10102,900001
+9251,Elementary storage supervisors,4,4-digit occupation,401,10102
+9252,Warehouse operatives,4,4-digit occupation,402,10102
+9253,Delivery operatives,4,4-digit occupation,403,10102
+9259,Elementary storage occupations n.e.c.,4,4-digit occupation,404,10102
+926,Other Elementary Services Occupations,3,3-digit occupation,10103,900001
+9261,Bar and catering supervisors,4,4-digit occupation,405,10103
+9262,Hospital porters,4,4-digit occupation,406,10103
+9263,Kitchen and catering assistants,4,4-digit occupation,407,10103
+9264,Waiters and waitresses,4,4-digit occupation,408,10103
+9265,Bar staff,4,4-digit occupation,409,10103
+9266,Coffee shop workers,4,4-digit occupation,410,10103
+9267,Leisure and theme park attendants,4,4-digit occupation,411,10103
+9269,Other elementary services occupations n.e.c.,4,4-digit occupation,412,10103
