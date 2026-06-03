@@ -1,0 +1,116 @@
+# Career Pivot Navigator
+
+A governed, grounded career-transition guidance tool. It translates a person's
+experience into realistic civilian occupations grounded in real UK labour-market
+data, then helps produce one cited transition plan. The engine is general; v0 is
+demoed on UK Armed Forces service leavers.
+
+This repository is the deterministic data and logic layer, shipped as a local
+MCP server. **Phase 0** (this slice) delivers one tool that returns cited pay,
+demand, a 2035 projection and skills for an occupation.
+
+## The defining constraint: no LLM API
+
+All language-model reasoning happens inside the **end user's own Claude**, never
+via an API key held by this code. This repository instantiates no model, depends
+on no LLM SDK, and needs no API key. The product ships as three Anthropic-native
+pieces a user installs into their own Claude:
+
+1. a deterministic **MCP server** (this repo) carrying the data and logic;
+2. a **Claude Skill** carrying the workflow and guardrails (later phase);
+3. a **live artifact** rendered by the user's Claude (later phase).
+
+The split is deliberate: the fuzzy work (reading a free-text profile, military
+to civilian translation, skills-adjacency judgement, plan prose) is done by the
+user's Claude. Everything numeric and factual stays here, deterministic and unit
+tested. Claude is never asked to recall a number a tool can return.
+
+## Responsible spine
+
+Built in, not bolted on:
+
+- **Grounded with provenance.** Every figure carries its source, licence and
+  as-of date. No un-sourced numbers.
+- **Guidance, never determination.** The output is guidance for a person or
+  adviser. It decides no eligibility, benefit, legal, medical or financial question.
+- **Transparent uncertainty.** Suppressed or unreliable estimates are returned
+  as unavailable with a note, never guessed. Pay carries the ONS reliability
+  band; the 2035 projection states its 2-digit resolution limit.
+- **Open data only.** Every source is Open Government Licence v3.0 or CC BY 4.0,
+  with attribution. Nothing classified, employer-connected or clearance-specific.
+- **Human in the loop, data control.** The user owns their profile; the server
+  is stateless and retains nothing.
+
+## What Phase 0 delivers
+
+One MCP tool, `cpn_get_occupation_lmi`, taking a SOC2020 code (e.g. `2231`) or a
+free-text title (e.g. `electrician`) and returning a fully cited profile:
+
+| Data point | Source | Licence |
+|---|---|---|
+| Pay (gross weekly + annual, median + mean) | ONS ASHE Table 14 | OGL v3.0 |
+| Demand (current UK employment) | ONS APS via Nomis API (live) | OGL v3.0 |
+| Projection to 2035 (+ direction) | DfE Skills Imperative 2035 | OGL v3.0 |
+| Skills (essential + optional) | ESCO API (live) | CC BY 4.0 |
+
+Pay and the projection are shipped as derived CSVs; employment and skills are
+fetched live from keyless APIs. A title resolves to the closest SOC2020 unit
+group, with alternatives returned for disambiguation. See
+[data/PROVENANCE.md](data/PROVENANCE.md) for full source provenance and the note
+on why this replaced the discontinued LMI for All API.
+
+## Install and run
+
+Requires Python 3.12+ and [uv](https://docs.astral.sh/uv/).
+
+```bash
+uv sync                      # create the environment
+uv run cpn-mcp               # run the MCP server over stdio (local hosting)
+uv run pytest -m "not live"  # fast offline test suite
+uv run pytest -m live        # end-to-end tests against the real ONS and ESCO APIs
+uv run ruff check .          # lint
+```
+
+### Regenerate the data
+
+The committed CSVs in `src/cpn/lmi/data/` are derived from open sources and
+reproducible:
+
+```bash
+bash scripts/fetch_raw_sources.sh          # download raw OGL sources to data/raw/
+uv run python scripts/build_soc2020.py
+uv run python scripts/build_ashe_pay.py
+uv run python scripts/build_projections.py
+uv run python scripts/build_esco_crosswalk.py
+```
+
+### Use it in Claude (local MCP)
+
+Add to `claude_desktop_config.json`:
+
+```json
+{
+  "mcpServers": {
+    "cpn": {
+      "command": "uv",
+      "args": ["run", "--directory", "/absolute/path/to/career-pivot-navigator", "cpn-mcp"]
+    }
+  }
+}
+```
+
+## Roadmap
+
+- **Phase 0 (done):** the cited occupation LMI tool, with tests.
+- **Phase 1:** military-to-civilian SOC seed map and candidate ranking as tools.
+- **Phase 2:** the `build-transition-plan` Skill orchestrating the flow and
+  enforcing the responsible-spine guardrails.
+- **Phase 3:** the publish-from-server artifact (shortlist + plan).
+- **Phase 4:** the eval (tool tests plus a skill-conformance checklist).
+
+See [V0-PLAN.md](V0-PLAN.md) for the full brief.
+
+## Licence
+
+Code: MIT. Data: redistributed under the Open Government Licence v3.0 (ONS, DfE)
+and CC BY 4.0 (ESCO); see [data/PROVENANCE.md](data/PROVENANCE.md) for attribution.
