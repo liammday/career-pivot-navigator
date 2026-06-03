@@ -1,0 +1,44 @@
+[project]
+name = "career-pivot-navigator"
+version = "0.0.0"
+description = "Career Pivot Navigator: a governed, grounded career-transition guidance tool. Deterministic MCP data server; no LLM API."
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+dependencies = [
+    "mcp[cli]>=1.2,<2",
+    "httpx>=0.27",
+    "pydantic>=2.7",
+]
+
+[project.scripts]
+cpn-mcp = "cpn.mcp_server.__main__:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/cpn"]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "pytest-asyncio>=0.23",
+    "ruff>=0.5",
+    "xlrd>=2.0",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+markers = [
+    "live: test hits a real external API over the network; deselect with -m 'not live'",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "W"]

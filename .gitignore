@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+
+# Editors / OS
+.DS_Store
+
+# Large raw source data: reproducible from scripts/ + data/PROVENANCE.md.
+# Only the small derived CSVs in data/ are committed.
+data/raw/
