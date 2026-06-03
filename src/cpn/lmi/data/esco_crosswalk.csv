@@ -1,17 +1,42 @@
 soc_code,esco_uri,esco_title,isco_group
-2134,http://data.europa.eu/esco/occupation/f2b15a0e-e65a-438a-affb-29b9d50b77d1,software developer,2512
-2137,http://data.europa.eu/esco/occupation/cf2b03cd-feb7-4f47-90f6-ff1ed6016d3d,ICT network engineer,2523
+1134,http://data.europa.eu/esco/occupation/377865f0-c327-4599-8c7e-d428c6588edf,purchasing manager,1324
+1224,http://data.europa.eu/esco/occupation/20e39113-05f5-4184-94e2-f5e8e8c8d2ea,sport administrator,1349
+1241,http://data.europa.eu/esco/occupation/632e61c8-4e4b-44c7-b213-6dd5a174b143,distribution manager,1324
+1242,http://data.europa.eu/esco/occupation/2f5de1ab-eddf-4715-8193-e994912c22ea,warehouse manager,1324
+1243,http://data.europa.eu/esco/occupation/a2ff6cc3-15fa-4f02-a457-8fd5df7aa29e,intermodal logistics manager,1324
+2122,http://data.europa.eu/esco/occupation/579254cf-6d69-4889-9000-9c79dc568644,mechanical engineer,2144
+2123,http://data.europa.eu/esco/occupation/86ca306c-ab99-420a-9e2a-aa73c5c4de22,electrical engineer,2151
 2131,http://data.europa.eu/esco/occupation/8b6388a4-4904-471b-9331-d3b1211f5525,ICT project manager,1330
+2134,http://data.europa.eu/esco/occupation/f2b15a0e-e65a-438a-affb-29b9d50b77d1,software developer,2512
+2135,http://data.europa.eu/esco/occupation/a44a1dc5-be08-4840-8bd5-770c4ac1ca6d,ICT security technician,3512
+2137,http://data.europa.eu/esco/occupation/cf2b03cd-feb7-4f47-90f6-ff1ed6016d3d,ICT network engineer,2523
 2231,http://data.europa.eu/esco/occupation/95cda6a9-a70a-4a93-9442-11d573cb4a02,midwife,2222
 2233,http://data.europa.eu/esco/occupation/18e14e61-495b-44cc-a7c6-df4c625934ba,specialist nurse,2221
+2255,http://data.europa.eu/esco/occupation/0b5dfc02-b825-4445-811d-d39ed442657e,paramedic in emergency responses,3258
+2431,http://data.europa.eu/esco/occupation/6a29d804-f775-446c-bec7-35fc4e28ac97,business consultant,2421
+2455,http://data.europa.eu/esco/occupation/faed05c0-c1d1-4e34-b575-0dea96459e56,construction manager,1323
 3113,http://data.europa.eu/esco/occupation/b31e404e-9af6-457d-a58a-208f612eeba3,mechanical engineering technician,3115
+3114,http://data.europa.eu/esco/occupation/0f5cc4eb-925d-4b99-be6d-b0964a253a9a,civil engineering technician,3112
+3213,http://data.europa.eu/esco/occupation/76bded28-876a-40b2-9efb-3123c8f14cf6,dental technician,3214
+3312,http://data.europa.eu/esco/occupation/5793c124-c037-47b2-85b6-dd4a705968dc,police officer,5412
+3319,http://data.europa.eu/esco/occupation/e9507d34-c70f-474f-a4a3-d2cbfe50f6e9,security manager,1219
+3432,http://data.europa.eu/esco/occupation/3e9c1262-4fe2-4eb1-bf94-4fe64498393a,sports coach,3422
+3433,http://data.europa.eu/esco/occupation/c784c2db-e636-429f-8492-3191790a58d7,fitness instructor,3423
+3544,http://data.europa.eu/esco/occupation/d3edb8f8-3a06-47a0-8fb9-9b212c006aa2,data analyst,2511
+4134,http://data.europa.eu/esco/occupation/49e28648-4fa8-4b36-ac4d-781c108547bf,freight transport dispatcher,4323
 5213,http://data.europa.eu/esco/occupation/7aedaa07-3884-4c5b-88f9-80997b2aa54b,welder,7212
 5223,http://data.europa.eu/esco/occupation/269c47e7-9017-4aa6-bce8-49e89a696a64,industrial machinery mechanic,7233
 5231,http://data.europa.eu/esco/occupation/4ad4024e-d1d3-4dea-b6d1-2c7948111dce,vehicle technician,7231
 5234,http://data.europa.eu/esco/occupation/91373a70-79b6-47a2-aa50-07dfe20dd258,aircraft maintenance technician,7232
-5241,http://data.europa.eu/esco/occupation/5dbb9cf0-b226-402c-a295-2f42ef05ff8b,domestic electrician,7411
+5235,http://data.europa.eu/esco/occupation/8afab6c4-6145-4ea1-a0ae-d2c3438bda7e,shipwright,7214
+5241,http://data.europa.eu/esco/occupation/4910419f-b4af-4f59-b544-9dbebc8a74f0,electrician,7411
 5242,http://data.europa.eu/esco/occupation/056bef79-c125-47ab-b6b9-8eed05c9458c,telecommunications technician,7422
 5315,http://data.europa.eu/esco/occupation/ed3cf43d-c2c1-4c46-82fc-1375e27e0290,plumber,7126
 5316,http://data.europa.eu/esco/occupation/2a22ff9e-de3b-408d-b312-5034896cc4f4,carpenter,7115
-8211,http://data.europa.eu/esco/occupation/45037d43-a8f5-4f46-b332-b2935bc305f4,cargo vehicle driver,8332
+5319,http://data.europa.eu/esco/occupation/fb7e2f4f-1545-42f1-972e-94082e49c6dc,building construction worker,9313
+5330,http://data.europa.eu/esco/occupation/e575efca-c3e4-43fe-8c46-327d310f795e,underwater construction supervisor,3123
+5434,http://data.europa.eu/esco/occupation/1009be17-7efd-45f1-a033-566bf179c588,chef,3434
+5436,http://data.europa.eu/esco/occupation/d5eb6150-bbff-4a9c-9d0c-21eab4dbe2b6,restaurant manager,1412
+6132,http://data.europa.eu/esco/occupation/976f752c-5f10-42ca-84fb-89aa529af04f,patient transport services driver,8322
+8211,http://data.europa.eu/esco/occupation/a504e79e-f146-4773-a1cf-2b15b9d614db,moving truck driver,8332
 9231,http://data.europa.eu/esco/occupation/31808988-fc0a-4bc3-9e47-27216d6759f5,security guard,5414

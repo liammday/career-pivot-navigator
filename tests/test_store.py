@@ -9,7 +9,7 @@ def test_store_loads_expected_tables():
     assert len(store.soc_records) == 552  # 412 unit + 104 minor + 26 sub-major + 9 major + total
     assert len(store.projections) == 412
     assert len(store.ashe) == 551
-    assert len(store.esco) == 16
+    assert len(store.esco) == 41
     assert len(store.military_seed) == 41
 
 
