@@ -111,13 +111,19 @@ Add to `claude_desktop_config.json`:
 }
 ```
 
+Then install the Skill so Claude drives the connector through the right
+workflow and guardrails: in Claude, go to Customize > Skills > Upload and add
+`skill/` (the `build-transition-plan` Skill). The connector supplies the cited
+data; the Skill supplies the workflow and the responsible-spine rules.
+
 ## Roadmap
 
 - **Phase 0 (done):** the cited occupation LMI tool, with tests.
 - **Phase 1 (done):** military-to-civilian SOC seed map and candidate ranking as
   tools; Claude can produce a grounded, ranked shortlist for a profile.
-- **Phase 2:** the `build-transition-plan` Skill orchestrating the flow and
-  enforcing the responsible-spine guardrails.
+- **Phase 2 (done):** the `build-transition-plan` Skill (`skill/`) orchestrating
+  the flow in the user's Claude and enforcing the responsible-spine guardrails;
+  see `skill/examples/` for a worked run.
 - **Phase 3:** the publish-from-server artifact (shortlist + plan).
 - **Phase 4:** the eval (tool tests plus a skill-conformance checklist).
 

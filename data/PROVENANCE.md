@@ -40,8 +40,9 @@ candidate SOC code is checked to exist in `soc2020.csv`.
 - **ASHE reliability.** Each pay figure carries the ONS coefficient-of-variation
   reliability band (precise / reasonable / use with caution / unreliable /
   suppressed). Suppressed estimates are returned as unavailable, never guessed.
-- **Skills crosswalk is a curated v0 seed** (16 occupations). Occupations
-  outside it return employment, pay and projection but no skills, and say so.
+- **Skills crosswalk is a curated v0 seed** (41 occupations, covering every
+  occupation the military seed can suggest). Occupations outside it return
+  employment, pay and projection but no skills, and say so.
 
 ## Note on LMI for All
 
