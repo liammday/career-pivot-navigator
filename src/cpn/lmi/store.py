@@ -8,7 +8,7 @@ time by the service.
 from __future__ import annotations
 
 import csv
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from pathlib import Path
 
 DATA_DIR = Path(__file__).parent / "data"
@@ -21,6 +21,7 @@ class DataStore:
     ashe: dict[str, dict[str, str]]
     projections: dict[str, dict[str, str]]
     esco: dict[str, dict[str, str]]
+    military_seed: list[dict[str, str]] = field(default_factory=list)
 
 
 def _rows(path: Path) -> list[dict[str, str]]:
@@ -40,4 +41,5 @@ def load_store(data_dir: Path = DATA_DIR) -> DataStore:
         ashe=_by(_rows(data_dir / "ashe_pay.csv"), "soc_code"),
         projections=_by(_rows(data_dir / "projections.csv"), "soc_code"),
         esco=_by(_rows(data_dir / "esco_crosswalk.csv"), "soc_code"),
+        military_seed=_rows(data_dir / "military_seed.csv"),
     )

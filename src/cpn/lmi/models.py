@@ -99,3 +99,47 @@ class OccupationProfile(BaseModel):
     skills_note: str | None = None
     notes: list[str] = Field(default_factory=list, description="General caveats about the profile")
     guidance: str = Field(description="Guidance-not-determination disclaimer")
+
+
+class RoleCandidate(BaseModel):
+    """A curated civilian occupation suggested for a military role."""
+
+    soc_code: str = Field(description="Candidate SOC2020 code")
+    title: str = Field(description="SOC2020 occupation title")
+    rationale: str = Field(description="Why this is a plausible civilian destination")
+    confidence: str = Field(description="Curator confidence: high / medium / low")
+    trade_key: str = Field(description="Seed trade the candidate came from")
+
+
+class TranslationResult(BaseModel):
+    """Curated civilian candidates for a free-text military role."""
+
+    query: str = Field(description="The military role queried")
+    matched_trades: list[str] = Field(default_factory=list, description="Seed trades matched")
+    candidates: list[RoleCandidate] = Field(default_factory=list)
+    note: str = Field(description="Curated-seed disclaimer or guidance when unmatched")
+
+
+class RankedOccupation(BaseModel):
+    """One occupation in a ranked shortlist, with transparent score components."""
+
+    rank: int = Field(description="1-based position in the shortlist")
+    soc_code: str
+    title: str
+    score: float = Field(description="Overall score, 0-1, relative within this shortlist")
+    components: dict[str, float | None] = Field(
+        description="Normalised 0-1 components: pay, demand, growth (null if unavailable)"
+    )
+    inputs: dict[str, float | None] = Field(
+        description="Raw figures behind the score: pay, employment, growth"
+    )
+    citations: list[Citation] = Field(default_factory=list)
+    note: str | None = None
+
+
+class RankResult(BaseModel):
+    """A ranked shortlist plus the weights and method used."""
+
+    weights: dict[str, float] = Field(description="Weights applied to pay/demand/growth")
+    ranked: list[RankedOccupation] = Field(default_factory=list)
+    note: str = Field(description="How to read the scores")

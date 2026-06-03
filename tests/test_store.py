@@ -10,6 +10,7 @@ def test_store_loads_expected_tables():
     assert len(store.projections) == 412
     assert len(store.ashe) == 551
     assert len(store.esco) == 16
+    assert len(store.military_seed) == 41
 
 
 def test_known_lookups_resolve():

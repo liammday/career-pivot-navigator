@@ -12,11 +12,19 @@ from collections.abc import Awaitable, Callable
 
 from cpn.lmi.ashe import lookup_pay
 from cpn.lmi.esco import fetch_skills
-from cpn.lmi.models import DemandFigure, OccupationProfile, SkillsResult
+from cpn.lmi.models import (
+    DemandFigure,
+    OccupationProfile,
+    RankResult,
+    SkillsResult,
+    TranslationResult,
+)
 from cpn.lmi.nomis import fetch_employment
 from cpn.lmi.projections import lookup_projection
+from cpn.lmi.rank import rank
 from cpn.lmi.soc import resolve
 from cpn.lmi.store import DataStore
+from cpn.lmi.taxonomy import translate
 
 GUIDANCE = (
     "This is labour-market guidance, not a determination. It does not decide "
@@ -123,3 +131,60 @@ async def _skills(store: DataStore, soc: str, fetcher: SkillsFetcher):
             "essential skills shown in full."
         )
     return skills, note
+
+
+def translate_military_role(query: str, store: DataStore) -> TranslationResult:
+    """Map a free-text military role to curated civilian SOC candidates."""
+    return translate(store.military_seed, store.soc_by_code, query)
+
+
+async def rank_occupations(
+    soc_codes: list[str],
+    store: DataStore,
+    *,
+    weights: dict[str, float] | None = None,
+    demand_fetcher: DemandFetcher = fetch_employment,
+) -> RankResult:
+    """Rank candidate SOC codes on cited pay, demand and 2035 projection.
+
+    Each candidate is grounded from the same sources as the Phase 0 tool: pay
+    and projection from shipped files, employment fetched live. A figure that is
+    missing is simply dropped from that candidate's score, never fabricated.
+    """
+    items = []
+    for soc in soc_codes:
+        record = store.soc_by_code.get(soc, {})
+        citations = []
+
+        pay, _, _ = lookup_pay(store.ashe, soc)
+        pay_value = pay.gross_annual_median if pay else None
+        if pay_value is not None:
+            citations.append(pay.citation)
+
+        projection = lookup_projection(store.projections, soc)
+        growth = projection.pct_change if projection else None
+        if projection is not None:
+            citations.append(projection.citation)
+
+        employment = None
+        nomis_value = record.get("nomis_value")
+        if nomis_value:
+            try:
+                demand = await demand_fetcher(nomis_value)
+            except Exception:
+                demand = None
+            if demand is not None:
+                employment = demand.employment
+                citations.append(demand.citation)
+
+        items.append(
+            {
+                "soc_code": soc,
+                "title": record.get("title", ""),
+                "pay": pay_value,
+                "employment": employment,
+                "growth": growth,
+                "citations": citations,
+            }
+        )
+    return rank(items, weights)

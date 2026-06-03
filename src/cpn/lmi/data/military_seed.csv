@@ -1,0 +1,42 @@
+trade_key,aliases,candidate_soc,rationale,confidence
+vehicle_mechanic,REME;vehicle mechanic;recovery mechanic;motor transport;mechanic;armourer,5231,Direct civilian equivalent of military vehicle maintenance,high
+vehicle_mechanic,REME;vehicle mechanic;recovery mechanic;motor transport;mechanic;armourer,5223,Maintenance-fitter roles draw on the same mechanical skills,medium
+vehicle_mechanic,REME;vehicle mechanic;recovery mechanic;motor transport;mechanic;armourer,1241,Senior experience can lead into fleet and transport management,low
+logistics_supply,RLC;logistics;supplier;storeman;stores;supply chain;quartermaster;materiel,1243,Senior logistics roles map to civilian logistics management,high
+logistics_supply,RLC;logistics;supplier;storeman;stores;supply chain;quartermaster;materiel,1242,Depot and stores work maps to storage and warehousing management,high
+logistics_supply,RLC;logistics;supplier;storeman;stores;supply chain;quartermaster;materiel,4134,Junior stores roles map to distribution administration,medium
+logistics_supply,RLC;logistics;supplier;storeman;stores;supply chain;quartermaster;materiel,1134,Procurement experience supports purchasing roles,low
+hgv_driver,driver;HGV;LGV;class 1;C+E;transport operative,8211,Military LGV licences and experience transfer directly,high
+hgv_driver,driver;HGV;LGV;class 1;C+E;transport operative,1241,Progression into transport and distribution management,low
+signals_comms,Royal Signals;signaller;communications;CIS;radio operator;comms,5242,Field communications and CIS install and repair experience,high
+signals_comms,Royal Signals;signaller;communications;CIS;radio operator;comms,2137,Network operation and administration experience,medium
+signals_comms,Royal Signals;signaller;communications;CIS;radio operator;comms,2135,Some CIS roles touch information security,low
+infantry_combat,infantry;combat;rifleman;guardsman;dismounted close combat,9231,Common first civilian destination using discipline and vigilance,medium
+infantry_combat,infantry;combat;rifleman;guardsman;dismounted close combat,3319,Close protection and security supervision,medium
+infantry_combat,infantry;combat;rifleman;guardsman;dismounted close combat,3312,Policing is a frequent route for combat-arms leavers,medium
+medic,RAMC;CMT;combat medical technician;medic;medical assistant,2255,Clinical experience aligns with paramedic pathways subject to registration,high
+medic,RAMC;CMT;combat medical technician;medic;medical assistant,6132,Direct entry route into ambulance services,high
+medic,RAMC;CMT;combat medical technician;medic;medical assistant,3213,Clinical-technical roles in healthcare,medium
+medic,RAMC;CMT;combat medical technician;medic;medical assistant,2233,Possible with nursing conversion and registration,low
+combat_engineer,Royal Engineers;sapper;combat engineer;field engineer;RE,3114,Military construction and engineering experience transfers,high
+combat_engineer,Royal Engineers;sapper;combat engineer;field engineer;RE,5319,General construction trades,medium
+combat_engineer,Royal Engineers;sapper;combat engineer;field engineer;RE,5330,Senior experience suits trade supervision,medium
+combat_engineer,Royal Engineers;sapper;combat engineer;field engineer;RE,2455,Senior roles can lead into construction project management,low
+chef_catering,chef;catering;cook;cookhouse;RLC chef,5434,Direct civilian equivalent,high
+chef_catering,chef;catering;cook;cookhouse;RLC chef,5436,Catering and bar management,medium
+aircraft_technician,RAF;FAA;aircraft technician;avionics;airframe;propulsion;aircraft engineer,5234,Direct civilian aircraft maintenance subject to CAA or EASA licensing,high
+aircraft_technician,RAF;FAA;aircraft technician;avionics;airframe;propulsion;aircraft engineer,5223,Transferable precision fitting skills,low
+physical_training,PTI;physical training instructor;APTC;fitness instructor,3433,Direct fit for fitness instruction,high
+physical_training,PTI;physical training instructor;APTC;fitness instructor,3432,Coaching and instruction roles,high
+physical_training,PTI;physical training instructor;APTC;fitness instructor,1224,Progression into leisure and sports management,medium
+provost_police,RMP;Royal Military Police;RAF Police;provost;service police,3312,Military policing maps to civilian policing,high
+provost_police,RMP;Royal Military Police;RAF Police;provost;service police,3319,Investigation and close protection roles,medium
+provost_police,RMP;Royal Military Police;RAF Police;provost;service police,9231,Wider private security sector,medium
+marine_engineer,Royal Navy;marine engineer;marine engineering technician;stoker;ME,5223,Mechanical maintenance experience transfers,medium
+marine_engineer,Royal Navy;marine engineer;marine engineering technician;stoker;ME,5235,Marine engineering and ship repair trades,medium
+marine_engineer,Royal Navy;marine engineer;marine engineering technician;stoker;ME,2122,Engineering roles with further qualifications,low
+electrician_electrical,electrician;electrical;electrical fitter;REME electronics;lineman,5241,Direct civilian equivalent,high
+electrician_electrical,electrician;electrical;electrical fitter;REME electronics;lineman,2123,Electrical engineering roles with further qualifications,low
+intelligence_analyst,intelligence;int corps;intelligence analyst;G2;imagery analyst,3544,Analytical tradecraft transfers to data analysis,medium
+intelligence_analyst,intelligence;int corps;intelligence analyst;G2;imagery analyst,2431,Briefing and analysis skills suit business analysis,low
+intelligence_analyst,intelligence;int corps;intelligence analyst;G2;imagery analyst,2135,Some intelligence roles overlap cyber security,low

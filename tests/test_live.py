@@ -6,7 +6,7 @@ suite (`-m 'not live'`) so offline runs stay green.
 
 import pytest
 
-from cpn.lmi.service import build_occupation_lmi
+from cpn.lmi.service import build_occupation_lmi, rank_occupations
 from cpn.lmi.store import load_store
 
 pytestmark = [pytest.mark.live, pytest.mark.asyncio]
@@ -39,3 +39,14 @@ async def test_title_query_resolves_live():
     assert p.occupation is not None
     assert p.matched_from == "title"
     assert p.demand is not None, p.demand_note
+
+
+async def test_rank_occupations_live():
+    store = load_store()
+    res = await rank_occupations(
+        ["5231", "5223", "1241"], store
+    )  # REME vehicle-mechanic candidates
+    assert len(res.ranked) == 3
+    assert [r.rank for r in res.ranked] == [1, 2, 3]
+    assert res.ranked[0].score >= res.ranked[-1].score
+    assert all(r.citations for r in res.ranked)  # every ranked occupation is grounded
