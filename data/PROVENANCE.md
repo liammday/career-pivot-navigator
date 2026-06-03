@@ -19,6 +19,16 @@ re-fetch with `scripts/fetch_raw_sources.sh`.
 | Employment projection to 2035 | DfE "Labour market and skills projections" (Skills Imperative 2035) via Explore Education Statistics | bulk download, parsed + shipped | OGL v3.0 | base 2021, horizon 2035 | Contains public sector information licensed under the Open Government Licence v3.0 |
 | Skills per occupation | ESCO (European Commission) | live HTTPS GET, no key | CC BY 4.0 | ESCO v1.2.x | © European Union, ESCO, CC BY 4.0 |
 
+## Curated taxonomy (editorial, not a measured source)
+
+`military_seed.csv` maps common UK military trades to candidate civilian SOC2020
+occupations. It is a **curated editorial v0 seed**, not data measured from a
+source: hand-authored, carrying a per-candidate rationale and a curator
+confidence (high/medium/low). The tool returns it as a starting point to
+validate with a careers adviser, never as a determination, and the fuzzy
+translation of roles outside the seed is left to the user's Claude. Every
+candidate SOC code is checked to exist in `soc2020.csv`.
+
 ## Known limitations (surfaced to the user, never hidden)
 
 - **Mixed vintages.** Pay is 2021, employment is the latest APS period, the

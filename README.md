@@ -41,10 +41,10 @@ Built in, not bolted on:
 - **Human in the loop, data control.** The user owns their profile; the server
   is stateless and retains nothing.
 
-## What Phase 0 delivers
+## What the server provides
 
-One MCP tool, `cpn_get_occupation_lmi`, taking a SOC2020 code (e.g. `2231`) or a
-free-text title (e.g. `electrician`) and returning a fully cited profile:
+**`cpn_get_occupation_lmi`** (Phase 0) takes a SOC2020 code (e.g. `2231`) or a
+free-text title (e.g. `electrician`) and returns a fully cited profile:
 
 | Data point | Source | Licence |
 |---|---|---|
@@ -58,6 +58,18 @@ fetched live from keyless APIs. A title resolves to the closest SOC2020 unit
 group, with alternatives returned for disambiguation. See
 [data/PROVENANCE.md](data/PROVENANCE.md) for full source provenance and the note
 on why this replaced the discontinued LMI for All API.
+
+**`cpn_translate_military_role`** (Phase 1) maps a free-text UK military role
+(e.g. `REME vehicle mechanic`) to candidate civilian SOC2020 occupations from a
+curated seed, each with a rationale and a curator confidence. It is an editorial
+starting point to validate with a careers adviser, not a determination; roles
+outside the seed are translated by the user's Claude.
+
+**`cpn_rank_occupations`** (Phase 1) ranks candidate SOC codes on cited pay,
+demand and 2035 growth, with transparent min-max components and optional weights.
+Skills fit and personal circumstances are left to the user's Claude. Together the
+three tools let Claude turn a service-leaver profile into a grounded, ranked
+shortlist: translate the role, rank the candidates, profile the top choice.
 
 ## Install and run
 
@@ -102,7 +114,8 @@ Add to `claude_desktop_config.json`:
 ## Roadmap
 
 - **Phase 0 (done):** the cited occupation LMI tool, with tests.
-- **Phase 1:** military-to-civilian SOC seed map and candidate ranking as tools.
+- **Phase 1 (done):** military-to-civilian SOC seed map and candidate ranking as
+  tools; Claude can produce a grounded, ranked shortlist for a profile.
 - **Phase 2:** the `build-transition-plan` Skill orchestrating the flow and
   enforcing the responsible-spine guardrails.
 - **Phase 3:** the publish-from-server artifact (shortlist + plan).
