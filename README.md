@@ -6,8 +6,13 @@ data, then helps produce one cited transition plan. The engine is general; v0 is
 demoed on UK Armed Forces service leavers.
 
 This repository is the deterministic data and logic layer, shipped as a local
-MCP server. **Phase 0** (this slice) delivers one tool that returns cited pay,
-demand, a 2035 projection and skills for an occupation.
+MCP server. v0 is feature-complete: four tools that translate a military role
+into civilian occupations, ground them in cited labour-market data, rank them,
+and render one cited transition plan, plus a Claude Skill that orchestrates the
+flow and enforces the responsible-spine guardrails.
+
+Part of [Liam Day's](https://www.liamday.co.uk) applied-AI portfolio. Case
+study: <https://www.liamday.co.uk/projects/career-pivot-navigator/>
 
 ## The defining constraint: no LLM API
 
