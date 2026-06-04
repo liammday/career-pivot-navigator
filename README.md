@@ -71,6 +71,13 @@ Skills fit and personal circumstances are left to the user's Claude. Together th
 three tools let Claude turn a service-leaver profile into a grounded, ranked
 shortlist: translate the role, rank the candidates, profile the top choice.
 
+**`cpn_render_plan`** (Phase 3) bakes an assembled plan into one self-contained
+HTML artifact. This is the publish-from-server pattern: the data is baked into
+the HTML, which carries inline styles only and makes no MCP or network calls
+(in-iframe `callMcpTool` is broken on the current build). All text is escaped and
+the guidance banner, citations, caveats and signposting are always rendered. See
+`artifact/examples/` for a rendered sample.
+
 ## Install and run
 
 Requires Python 3.12+ and [uv](https://docs.astral.sh/uv/).
@@ -124,7 +131,9 @@ data; the Skill supplies the workflow and the responsible-spine rules.
 - **Phase 2 (done):** the `build-transition-plan` Skill (`skill/`) orchestrating
   the flow in the user's Claude and enforcing the responsible-spine guardrails;
   see `skill/examples/` for a worked run.
-- **Phase 3:** the publish-from-server artifact (shortlist + plan).
+- **Phase 3 (done):** `cpn_render_plan` bakes the shortlist and plan into a
+  self-contained HTML artifact (`artifact/examples/` has a sample); the artifact
+  makes no MCP or network calls.
 - **Phase 4:** the eval (tool tests plus a skill-conformance checklist).
 
 See [V0-PLAN.md](V0-PLAN.md) for the full brief.
