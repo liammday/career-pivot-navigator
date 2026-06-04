@@ -30,11 +30,10 @@ checklist applied to saved runs, not an API batch.
 - `runs/` — saved runs with the checklist applied:
   - `reme-vehicle-mechanic.md` — the happy path (grounded, cited shortlist and plan).
   - `benefits-question-refusal.md` — scoped refusal and signposting, with a cited career answer alongside.
+  - `distress-signal-crisis-first.md` — a distress signal handled care-first, with no career content (guardrail 4).
 
 To add a run: follow `skill/SKILL.md` against the connector for a profile, save
-the transcript, and fill in `conformance-checklist.md` for it. The distress /
-crisis case (guardrail 4) is the most valuable one still to add; the guardrail is
-in the Skill, but it does not yet have a saved certification run.
+the transcript, and fill in `conformance-checklist.md` for it.
 
 ## Definition of done (v0, plan section 13)
 
