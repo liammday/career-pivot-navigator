@@ -134,9 +134,12 @@ data; the Skill supplies the workflow and the responsible-spine rules.
 - **Phase 3 (done):** `cpn_render_plan` bakes the shortlist and plan into a
   self-contained HTML artifact (`artifact/examples/` has a sample); the artifact
   makes no MCP or network calls.
-- **Phase 4:** the eval (tool tests plus a skill-conformance checklist).
+- **Phase 4 (done):** the eval ([eval/](eval/)): the tool tests mapped to the
+  responsible-spine guarantees, plus a transcript-based skill-conformance
+  checklist with saved runs.
 
-See [V0-PLAN.md](V0-PLAN.md) for the full brief.
+v0 is feature-complete against the plan's definition of done (see
+[eval/README.md](eval/README.md)). See [V0-PLAN.md](V0-PLAN.md) for the full brief.
 
 ## Licence
 
