@@ -8,10 +8,13 @@ prose) happens in the user's own Claude, guided by the Skill.
 
 from __future__ import annotations
 
+from html import escape
+
 from mcp.server.fastmcp import FastMCP
 from pydantic import BaseModel, ConfigDict, Field
 
-from cpn.lmi.models import OccupationProfile, RankResult, TranslationResult
+from cpn.lmi.models import OccupationProfile, RankResult, TransitionPlan, TranslationResult
+from cpn.lmi.render import render_plan
 from cpn.lmi.service import (
     GUIDANCE,
     build_occupation_lmi,
@@ -216,4 +219,53 @@ async def cpn_rank_occupations(params: RankOccupationsQuery) -> RankResult:
         return RankResult(
             weights=params.weights or {},
             note=f"Ranking failed unexpectedly ({type(e).__name__}). Please try again.",
+        )
+
+
+@mcp.tool(
+    name="cpn_render_plan",
+    annotations={
+        "title": "Render a transition plan into a self-contained HTML artifact",
+        "readOnlyHint": True,
+        "destructiveHint": False,
+        "idempotentHint": True,
+        "openWorldHint": False,  # pure render, no external calls
+    },
+)
+async def cpn_render_plan(plan: TransitionPlan) -> str:
+    """Bake an assembled transition plan into one self-contained HTML document.
+
+    This is the publish-from-server step. Assemble the plan yourself from the
+    other tools' cited figures plus your own prose (profile summary, skills gap,
+    route signposts), then call this to get inert HTML to present as an artifact.
+    The HTML has inline styles only, no scripts, no external resources and no
+    callbacks, so the artifact never calls MCP from inside the iframe (that path
+    is broken). All text is HTML-escaped, and the guidance-not-determination
+    banner, per-figure citations, caveats and support signposting are always
+    rendered.
+
+    Args:
+        plan (TransitionPlan): the assembled plan, with fields:
+            - subject (str), from_role (str), profile_summary (str)
+            - assumptions (list[str])
+            - shortlist (list of {soc_code, title, fit, rationale, pay,
+              employment, outlook}); pay/employment/outlook are
+              {value, source, as_of} or null
+            - recommended ({soc_code, title, summary, pay, employment, outlook,
+              skills_gap{have,partial,build}, routes})
+            - caveats (list[str]), support (list[str]), generated_on (str)
+
+    Returns:
+        str: a complete, self-contained HTML document to display as an artifact.
+
+    Examples:
+        - After ranking and profiling, assemble the plan and call this to publish.
+    """
+    try:
+        return render_plan(plan)
+    except Exception as e:
+        return (
+            "<!doctype html><html lang='en'><body>"
+            f"<p>Could not render the plan ({escape(type(e).__name__)}). Please try again.</p>"
+            "</body></html>"
         )

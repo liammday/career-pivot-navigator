@@ -36,6 +36,8 @@ from memory. Three tools:
   employment and projected 2035 growth, with transparent components.
 - **`cpn_get_occupation_lmi`** — for one occupation, cited pay, demand, 2035
   projection and skills, each figure carrying its source and as-of date.
+- **`cpn_render_plan`** — bakes an assembled plan into a self-contained HTML
+  artifact (the publish step). Not a source of facts.
 
 **Golden rule:** every pay, employment, projection or skill figure you present
 must have come from one of these tools and must be shown with its source and
@@ -152,6 +154,21 @@ modest, and the caveats visible.
 - Data caveats: <pay vintage, 2-digit projection, curated skills seed, any weak matches>.
 - Your details were not stored. Support services if you need them: <from signposting.md>.
 ```
+
+### 9. Publish the artifact (optional)
+If the person would like a shareable page, assemble the plan as the structured
+input for `cpn_render_plan` (the same content as the template, as fields) and
+call it, then present the returned HTML as an artifact. You have already fetched
+and baked in the data, so the artifact is self-contained and makes no tool calls.
+Do not design it to call the connector: that path is broken, and it is not needed.
+
+## Plan data shape for `cpn_render_plan`
+
+`subject`, `from_role`, `profile_summary`, `assumptions[]`, `shortlist[]`
+(each `{soc_code, title, fit, rationale, pay, employment, outlook}` where each
+figure is `{value, source, as_of}` or omitted), `recommended`
+(`{soc_code, title, summary, pay, employment, outlook, skills_gap{have[],
+partial[], build[]}, routes[]}`), `caveats[]`, `support[]`, `generated_on`.
 
 ## References
 

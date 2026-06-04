@@ -13,6 +13,7 @@ async def test_tools_are_registered():
         "cpn_get_occupation_lmi",
         "cpn_translate_military_role",
         "cpn_rank_occupations",
+        "cpn_render_plan",
     } <= names
 
 
