@@ -143,3 +143,58 @@ class RankResult(BaseModel):
     weights: dict[str, float] = Field(description="Weights applied to pay/demand/growth")
     ranked: list[RankedOccupation] = Field(default_factory=list)
     note: str = Field(description="How to read the scores")
+
+
+class CitedValue(BaseModel):
+    """A single figure with its source and as-of date, ready to display."""
+
+    value: str = Field(description="Display value, e.g. '£37,342/yr median'")
+    source: str = Field(description="Source name, e.g. 'ONS ASHE'")
+    as_of: str = Field(description="Vintage or period, e.g. '2021 provisional'")
+
+
+class ShortlistItem(BaseModel):
+    """One occupation in the rendered shortlist."""
+
+    soc_code: str
+    title: str
+    fit: str = Field(description="Fit label, e.g. 'direct', 'close', 'stretch'")
+    rationale: str
+    pay: CitedValue | None = None
+    employment: CitedValue | None = None
+    outlook: CitedValue | None = None
+
+
+class SkillsGap(BaseModel):
+    """The skills gap for the recommended occupation."""
+
+    have: list[str] = Field(default_factory=list)
+    partial: list[str] = Field(default_factory=list)
+    build: list[str] = Field(default_factory=list)
+
+
+class RecommendedOccupation(BaseModel):
+    """The recommended focus occupation, with its cited figures and plan."""
+
+    soc_code: str
+    title: str
+    summary: str
+    pay: CitedValue | None = None
+    employment: CitedValue | None = None
+    outlook: CitedValue | None = None
+    skills_gap: SkillsGap
+    routes: list[str] = Field(default_factory=list, description="Official route signposts")
+
+
+class TransitionPlan(BaseModel):
+    """The full plan to bake into the artifact. Assembled by the user's Claude."""
+
+    subject: str = Field(default="your", description="Whose plan, e.g. a name or 'your'")
+    from_role: str = Field(description="The military role being transitioned from")
+    profile_summary: str = Field(description="Short structured summary of the person")
+    assumptions: list[str] = Field(default_factory=list)
+    shortlist: list[ShortlistItem] = Field(default_factory=list)
+    recommended: RecommendedOccupation
+    caveats: list[str] = Field(default_factory=list)
+    support: list[str] = Field(default_factory=list, description="Support signposting lines")
+    generated_on: str = Field(description="Date the plan was generated, e.g. '2026-06-03'")
