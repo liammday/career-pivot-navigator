@@ -150,3 +150,9 @@ v0 is feature-complete against the plan's definition of done (see
 
 Code: MIT. Data: redistributed under the Open Government Licence v3.0 (ONS, DfE)
 and CC BY 4.0 (ESCO); see [data/PROVENANCE.md](data/PROVENANCE.md) for attribution.
+
+<!-- wiki-migrate:documentation-pointer -->
+## Documentation
+
+Narrative and process docs live in the [wiki](https://github.com/liammday/career-pivot-navigator/wiki), not in this repo tree. New runbooks, design notes, and retrospectives belong there, not in docs/, comms/, or notes/ here.
+<!-- /wiki-migrate:documentation-pointer -->
